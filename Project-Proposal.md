@@ -1,0 +1,62 @@
+# CS-109 Final Project
+
+## Title of your project proposal
+The App Ambassador
+
+
+## Team Name
+Team Pivot
+
+## Team Member 1's Github username
+rjohnson42
+
+## Team Member 2's Github username
+skibum55
+
+## Team Member 3's Github username
+rickfarmer
+
+
+## Background and Motivation
+*Discuss your motivations and reasons for choosing this project, especially any background or research interests that may have influenced your decision.*
+
+We are entering the age of the third platform in IT.  The way we run applications is changing rapidly and significantly.  Platform zero -- apps were run on mainframes.  But they were too big and too expensive. Platform one -- apps ran on commoditized computer hardware like a PC. But there was great waste.  CPUs, memory and disk underutilized as single apps sat relatively idle to provide excess capacity for load that never came.  Platform two -- virtualize these computers so that several can run at once on one hardware computer.  Better using the CPU, memory, and disk of many connected computers, a cloud of infrastructure, so that there was much less waste.  The third platform moves the focus to driving business value, applications, instead of the cost, infrastructure.  We now virtualize applications into slices of CPU, memory and disk of virtualized machines called containers.  Producing far less waste because the application containers can be spun-up or down in reaction to demand nearly instantly, scaling applications to multiple nodes in places where capacity is available now, whether in Boston or Hong Kong.  To scale well, applications are being redesigned as microservices.  Little units of work providing well-defined services to the whole of the modern distributed application.  
+
+The key element enabling this is capacity planning and load alerting for the container managed clusters.  Do we need to scale now?  Do we scale the app out?  Because we need more resources to serve an avalanche of demand.  Or in, because Black Friday has passed and our retail app no longer needs to use so many resources.
+
+Our project is motivated by reducing waste and "right-sizing" energy consumption by linking it more directly to demand.  Not many have seen the inside of large Data Centers, but these are colossal energy-hungry ventures on a scale that is difficult to appreciate without seeing one in person.  Everything is planned around watt usage. About half of the wattage goes to server load and most of the rest to cooling equipment.  If we can better predict and scale compute resource load more efficiently we have the opportunity to effect change globally near the 800 TWhr (Terawatt per hour) level and, perhaps, slow the projected rise by 2020 of 1,500 TWhr.
+
+## Project Objectives
+*What are the scientific and inferential goals for this project? What would you like to learn and accomplish? List the benefits.*
+
+Our inferential goals are to understand how better to do capacity planning and alerting for microservice-based, container-managed clusters of compute resources.  We would like to learn what makes a good alert threshold, such that we can predictably recommend actions that will keep an application highly available under various demand scenarios ranging from low to high.  Effectively, we want to investigate the elasticity of supply and demand on compute resources so that we can make ongoing dynamic recommendations about the proper scale for a given set of inputs. 
+
+Benefits include:
+- Learning what a low usage state is for applications and provide information on the scale (how many compute nodes) that should be set on a dynamic basis
+- Reduction of energy usage by fitting the supply and demand more appropriately over time
+- Elastic compute.  The ability to prescriptively maintain application availability with the minimum amount of compute resources 
+
+## What Data?
+*From where and how are you collecting your data? Is the data publicly available? How big is it?*
+
+
+## Must-Have Features
+*These are features or calculations without which you would consider your project to be a failure.*
+
+## Optional Features
+*Those features or calculations which you consider would be nice to have, but not critical.*
+
+## Design Overview
+*List the statistical and computational methods you plan to use. Are you planning to use AWS?*
+
+## Verification
+*How will you verify your project's results? In other words, how do you know that your project does well?*
+
+## Visualization & Presentation
+*How will you visualize and communicate your results in your video and website?*
+
+## Schedule / timeline
+*Make sure that you plan your work so that you can avoid a big rush right before the final project deadline, and delegate different modules and responsibilities among your team members. Write this in terms of weekly deadlines.*
+
+## Team Member Contributions
+*List the contributions each team member will make.*
