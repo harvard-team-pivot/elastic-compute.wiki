@@ -22,9 +22,9 @@ rickfarmer
 
 We are entering the age of the third platform in IT.  The way we run applications is changing rapidly and significantly.  
 
-- Platform zero -- apps were run on mainframes.  But they were too big and too expensive. 
-- Platform one -- apps ran on commoditized computer hardware like a PC. But there was great waste.  CPUs, memory and disk underutilized as single apps sat relatively idle to provide excess capacity for load that never came.  
-- Platform two -- virtualize these computers so that several can run at once on one hardware computer.  Better using the CPU, memory, and disk of many connected computers, a cloud of infrastructure, so that there was much less waste.  
+- Platform Zero -- Apps were run on mainframes, but they were too big and too expensive. 
+- Platform One -- Apps ran on commoditized computer hardware such as a PC,but this came with a high degree of waste.  CPUs, memory and disk remained underutilized as single apps sat relatively idle to provide excess capacity for workloads that never came.  
+- Platform Two -- Computers were virtualized so that several would be able to run at once on one hardware computer.  This better used the CPU, memory, and disk of the inter-connected computers, thus creating a cloud of infrastructure resulting in much less waste.  
 
 The third platform moves the focus to driving business value, applications, instead of the cost, infrastructure.  We now virtualize applications into slices of CPU, memory and disk of virtualized machines called containers.  Producing far less waste because the application containers can be spun-up or down in reaction to demand nearly instantly, scaling applications to multiple nodes in places where capacity is available now, whether in Boston or Hong Kong.  To scale well, applications are being redesigned as microservices.  Little units of work providing well-defined services to the whole of the modern distributed application.  
 
