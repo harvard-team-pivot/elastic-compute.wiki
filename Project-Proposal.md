@@ -1,7 +1,7 @@
 # CS-109 Final Project
 
 ## Title of your project proposal
-The App Ambassador
+Elastic Compute
 
 
 ## Team Name
@@ -20,11 +20,17 @@ rickfarmer
 ## Background and Motivation
 *Discuss your motivations and reasons for choosing this project, especially any background or research interests that may have influenced your decision.*
 
-We are entering the age of the third platform in IT.  The way we run applications is changing rapidly and significantly.  Platform zero -- apps were run on mainframes.  But they were too big and too expensive. Platform one -- apps ran on commoditized computer hardware like a PC. But there was great waste.  CPUs, memory and disk underutilized as single apps sat relatively idle to provide excess capacity for load that never came.  Platform two -- virtualize these computers so that several can run at once on one hardware computer.  Better using the CPU, memory, and disk of many connected computers, a cloud of infrastructure, so that there was much less waste.  The third platform moves the focus to driving business value, applications, instead of the cost, infrastructure.  We now virtualize applications into slices of CPU, memory and disk of virtualized machines called containers.  Producing far less waste because the application containers can be spun-up or down in reaction to demand nearly instantly, scaling applications to multiple nodes in places where capacity is available now, whether in Boston or Hong Kong.  To scale well, applications are being redesigned as microservices.  Little units of work providing well-defined services to the whole of the modern distributed application.  
+We are entering the age of the third platform in IT.  The way we run applications is changing rapidly and significantly.  
 
-The key element enabling this is capacity planning and load alerting for the container managed clusters.  Do we need to scale now?  Do we scale the app out?  Because we need more resources to serve an avalanche of demand.  Or in, because Black Friday has passed and our retail app no longer needs to use so many resources.
+- Platform zero -- apps were run on mainframes.  But they were too big and too expensive. 
+- Platform one -- apps ran on commoditized computer hardware like a PC. But there was great waste.  CPUs, memory and disk underutilized as single apps sat relatively idle to provide excess capacity for load that never came.  
+- Platform two -- virtualize these computers so that several can run at once on one hardware computer.  Better using the CPU, memory, and disk of many connected computers, a cloud of infrastructure, so that there was much less waste.  
 
-Our project is motivated by reducing waste and "right-sizing" energy consumption by linking it more directly to demand.  Not many have seen the inside of large Data Centers, but these are colossal energy-hungry ventures on a scale that is difficult to appreciate without seeing one in person.  Everything is planned around watt usage. About half of the wattage goes to server load and most of the rest to cooling equipment.  If we can better predict and scale compute resource load more efficiently we have the opportunity to effect change globally near the 800 TWhr (Terawatt per hour) level and, perhaps, slow the projected rise by 2020 of 1,500 TWhr.
+The third platform moves the focus to driving business value, applications, instead of the cost, infrastructure.  We now virtualize applications into slices of CPU, memory and disk of virtualized machines called containers.  Producing far less waste because the application containers can be spun-up or down in reaction to demand nearly instantly, scaling applications to multiple nodes in places where capacity is available now, whether in Boston or Hong Kong.  To scale well, applications are being redesigned as microservices.  Little units of work providing well-defined services to the whole of the modern distributed application.  
+
+The key element enabling this is capacity planning and load alerting for the container managed clusters.  Do we need to scale now?  If so, do we scale the app out?  Because we need more resources to serve an avalanche of demand.  Or in, because Black Friday has passed and our retail app no longer needs to use so many resources.
+
+Our project is motivated to reduce waste by "right-sizing" energy consumption by linking it more directly to demand.  Not many have seen the inside of large Data Centers, but these are colossal energy-hungry ventures on a scale that is difficult to appreciate without seeing one in person.  Everything is planned around watt usage. About half of the wattage goes to server load and most of the rest to cooling equipment.  If we can better predict and scale compute resource load more efficiently we have the opportunity to effect change globally at the 800 TWhr (Terawatt per hour) level and, perhaps, slow the projected rise by 2020 to 1,500 TWhr.
 
 ## Project Objectives
 *What are the scientific and inferential goals for this project? What would you like to learn and accomplish? List the benefits.*
@@ -43,6 +49,7 @@ Benefits include:
 ## Must-Have Features
 *These are features or calculations without which you would consider your project to be a failure.*
 
+
 ## Optional Features
 *Those features or calculations which you consider would be nice to have, but not critical.*
 
@@ -55,8 +62,22 @@ Benefits include:
 ## Visualization & Presentation
 *How will you visualize and communicate your results in your video and website?*
 
+We intend to build a story about the importance of understanding elastic compute and its impact on resources, business value and cost.  We will drive our story through the website and our process book, the basis of which will be visualizations to support the findings and the goals of this project.  We expect our video to be story-driven including our visualizations in an attractive and compelling way, salted with interesting facts related to our research.  We expect to close with the open questions we have remaining about the potential of elastic compute and areas where there are remaining questions. 
+
 ## Schedule / timeline
 *Make sure that you plan your work so that you can avoid a big rush right before the final project deadline, and delegate different modules and responsibilities among your team members. Write this in terms of weekly deadlines.*
 
+We will be using an agile process to build our timelines, responsibilities can be found in out Pivotal Tracker project at https://www.pivotaltracker.com/n/projects/1480380
+
 ## Team Member Contributions
 *List the contributions each team member will make.*
+
+We will be using an agile methodology to complete our project.  But, generally, we have the following team members anchoring the responsibilities to ensure the team delivers as a whole.
+
+- Data (Sourcing, scraping method, cleanup, storage, compute infrastructure) - Sean?
+- Exploratory Data Analysis (iPython notebook, python code, visualizations, statical methods) - Robert?
+- Final Analysis (summation, what was learned?, answered questions, unanswered questions) - Rick?
+- Communication (repo, documentation, website, story to tell, presentation deck, video coordination) - Rick?
+
+Please note that the anchor is in charge of ensuring the delivery of the above work product by marshaling team resources collaboratively -- not necessarily doing all the work themselves.
+
