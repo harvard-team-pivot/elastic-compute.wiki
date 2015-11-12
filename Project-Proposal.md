@@ -45,16 +45,35 @@ Benefits include:
 ## What Data?
 *From where and how are you collecting your data? Is the data publicly available? How big is it?*
 
+We expect to collect data from deployments of Cloud Foundry, a container-based application platform that enables dynamic scaling and metric collection.  Ideally we will request the logging information from large production deployments of Cloud Foundry with data history spanning 30-90 days or greater.
 
 ## Must-Have Features
 *These are features or calculations without which you would consider your project to be a failure.*
 
+Identifying which factors are most important to the service will be our first step.
+
+While not completely identified initially, we expect that the utilization of the following will be of primary importance:
+- CPU
+- RAM
 
 ## Optional Features
 *Those features or calculations which you consider would be nice to have, but not critical.*
 
+While we intend to identify the factors of importance early in our discovery process.  We speculate that that the following features will be optional:
+- Application RAM
+- Application CPU
+- Network related metrics, 
+- CPU capacity entitlement
+- CPU usage
+- CPU idle summation
+- Disk read/write
+- Memory overhead 
+- IOPs
+
 ## Design Overview
 *List the statistical and computational methods you plan to use. Are you planning to use AWS?*
+
+We expect to use AWS as an element of computation.  
 
 ## Verification
 *How will you verify your project's results? In other words, how do you know that your project does well?*
@@ -80,4 +99,3 @@ We will be using an agile methodology to complete our project.  But, generally, 
 - Communication (repo, documentation, website, story to tell, presentation deck, video coordination) - Rick?
 
 Please note that the anchor is in charge of ensuring the delivery of the above work product by marshaling team resources collaboratively -- not necessarily doing all the work themselves.
-
