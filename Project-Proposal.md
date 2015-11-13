@@ -62,7 +62,7 @@ While not completely identified initially, we expect that the utilization of the
 While we intend to identify the factors of importance early in our discovery process.  We speculate that that the following features will be optional:
 - Application RAM
 - Application CPU
-- Network related metrics, 
+- Network related metrics
 - CPU capacity entitlement
 - CPU usage
 - CPU idle summation
@@ -81,7 +81,7 @@ We expect to use AWS as an element of computation.
 ## Visualization & Presentation
 *How will you visualize and communicate your results in your video and website?*
 
-We intend to build a story about the importance of understanding elastic compute and its impact on resources, business value and cost.  We will drive our story through the website and our process book, the basis of which will be visualizations to support the findings and the goals of this project.  We expect our video to be story-driven including our visualizations in an attractive and compelling way, salted with interesting facts related to our research.  We expect to close with the open questions we have remaining about the potential of elastic compute and areas where there are remaining questions. 
+We intend to build a story about the importance of understanding elastic compute and its impact on resources, business value, and cost.  We will drive our story through the website and our process book, the basis of which will be visualizations to support the findings and the goals of this project.  We expect our video to be story-driven including our visualizations in an attractive and compelling way, salted with interesting facts related to our research.  We would like to close with the open questions we have remaining about the potential of elastic compute and areas where there are remaining questions. 
 
 ## Schedule / timeline
 *Make sure that you plan your work so that you can avoid a big rush right before the final project deadline, and delegate different modules and responsibilities among your team members. Write this in terms of weekly deadlines.*
