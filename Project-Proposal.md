@@ -94,9 +94,9 @@ We will be using an agile process to build our timelines, responsibilities can b
 
 We will be using an agile methodology to complete our project.  But, generally, we have the following team members anchoring the responsibilities to ensure the team delivers as a whole.
 
-- Data (Sourcing, scraping method, cleanup, storage, compute infrastructure) - Sean?
-- Exploratory Data Analysis (iPython notebook, python code, visualizations, statistical methods) - Robert?
-- Final Analysis (summation, what was learned?, answered questions, unanswered questions) - Rick?
-- Communication (repo, documentation, website, story to tell, presentation deck, video coordination) - Rick?
+- Data (Sourcing, scraping method, cleanup, storage, compute infrastructure) - Sean
+- Exploratory Data Analysis (iPython notebook, python code, visualizations, statistical methods) - Robert
+- Final Analysis (summation, what was learned?, answered questions, unanswered questions) - Rick
+- Communication (repo, documentation, website, story to tell, presentation deck, video coordination) - Rick
 
 Please note that the anchor is in charge of ensuring the delivery of the above work product by marshaling team resources collaboratively -- not necessarily doing all the work themselves.
